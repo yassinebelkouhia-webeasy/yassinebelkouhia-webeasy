@@ -5,12 +5,10 @@
   </picture>
 </p>
 
-### Hi, I'm Yassine
+<div align="center">
 
-Design engineer at [Webeasy](https://webeasy.pro), based in Marrakech. I design product sites and apps in Figma, then build them myself: design tokens, motion, responsive layouts, all the way to production.
+### Design engineer, Webeasy
 
-- **Design:** UX/UI, branding, design systems
-- **Motion:** scroll reveals, micro-interactions, video and SVG animation
-- **Front-end:** Astro, Tailwind CSS, React, Motion
+I own design at Webeasy, from brand and interface to motion, and I ship it in code.
 
-**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [Webeasy](https://webeasy.pro)
+</div>
