@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.webp" alt="Yassine Ait Belkouhia, design engineer at Webeasy" width="100%">
+  <img src="./header.gif" alt="Yassine Ait Belkouhia, design engineer at Webeasy" width="100%">
 </p>
 
 ### Hi, I'm Yassine
