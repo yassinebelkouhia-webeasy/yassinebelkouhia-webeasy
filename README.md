@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center">
+  <img src="./header.webp" alt="Yassine Ait Belkouhia, design engineer at Webeasy" width="100%">
+</p>
 
-<!--
-**yassinebelkouhia-webeasy/yassinebelkouhia-webeasy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi, I'm Yassine
 
-Here are some ideas to get you started:
+Design engineer at [Webeasy](https://webeasy.pro), based in Marrakech. I design product sites and apps in Figma, then build them myself: design tokens, motion, responsive layouts, all the way to production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Design:** UX/UI, branding, design systems
+- **Motion:** scroll reveals, micro-interactions, video and SVG animation
+- **Front-end:** Astro, Tailwind CSS, React, Motion
+
+**Elsewhere:** [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [Webeasy](https://webeasy.pro)
